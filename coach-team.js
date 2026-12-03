@@ -212,7 +212,7 @@ function teamCard(t) {
     el('h2', {}, t.name),
     el('p', { class: 'small' }, `${SPORTS[t.sport] ?? t.sport} · ${t.coach_name}`),
     el('div', { class: 'team-code' }, el('span', { class: 'small' }, 'Team code'), el('strong', {}, t.join_code)),
-    el('p', {}, 'Families type it in the app: Parent tab, Coach’s team. ', el('a', { href: flyer.href }, 'Print a flyer with this code'), '.'),
+    el('p', {}, 'Families type it in the app: Parent tab, Join a team. ', el('a', { href: flyer.href }, 'Print a flyer with this code'), '.'),
     focus(t),
     body,
     deleteTeam(t),

@@ -2,7 +2,7 @@
 
 > A daily home training app for young athletes aged 6 to 14, used together with a parent. Football, basketball, baseball and softball, hockey and soccer. The plan changes with the athlete's age. The first 7 sessions are free for every athlete; then one family membership covers every athlete in the family. No ads, no chat and no tracking.
 
-The website has a page for each of the app's 178 drills: the steps, a starting amount and what to say. The harder levels are only in the app. This is general training guidance, not medical advice.
+The website has a page for each of the app's 179 drills: the steps, a starting amount and what to say. The harder levels are only in the app. This is general training guidance, not medical advice.
 
 ## Main pages
 - [Home](https://goatintraining.com/): what the app is and how the week works
@@ -11,11 +11,11 @@ The website has a page for each of the app's 178 drills: the steps, a starting a
 - [Support](https://goatintraining.com/support.html)
 
 ## Drill groups
-- [Sports drills for kids](https://goatintraining.com/drills/): 178 sports drills for kids ages 6 to 14 to do at home: speed, jumping, footwork, football, basketball, baseball, softball, hockey and soccer.
+- [Sports drills for kids](https://goatintraining.com/drills/): 179 sports drills for kids ages 6 to 14 to do at home: speed, jumping, footwork, football, basketball, baseball, softball, hockey and soccer.
 - [Speed drills for kids](https://goatintraining.com/drills/speed/): 11 speed drills for ages 6 to 14 to do at home: A-skips, sprint starts, flying sprints and more, each with plain steps and a starting amount.
 - [Jumping and strength drills for kids](https://goatintraining.com/drills/power/): 18 jumping, landing and body-weight strength drills for ages 6 to 14, with no gym: stick landings, broad jumps, squats, push-ups and more.
 - [Footwork and agility drills for kids](https://goatintraining.com/drills/footwork/): 11 footwork, balance and agility drills for ages 6 to 14 to do at home: jump rope, ladder patterns, the 5-10-5 shuttle and more.
-- [Warm-ups and stretching for young athletes](https://goatintraining.com/drills/warm-up/): Four short warm-up and stretching routines for young athletes, ages 6 to 14: a dynamic warm-up, a quick-feet warm-up, a control warm-up and a stretch.
+- [Warm-ups and stretching for young athletes](https://goatintraining.com/drills/warm-up/): Five short warm-up and stretching routines for young athletes, ages 6 to 14: easy, dynamic, quick-feet and control warm-ups, and a stretch.
 - [Football drills for kids](https://goatintraining.com/drills/football/): 38 football drills for ages 6 to 14 to do at home, in 5 sets: Hands, Throwing, Hand-eye, Carry and run and Routes and releases.
 - [Basketball drills for kids](https://goatintraining.com/drills/basketball/): 24 basketball drills for ages 6 to 14 to do at home, in 3 sets: Handles and shot; Finishing and footwork; Pass, defend, rebound.
 - [Baseball and softball drills for kids](https://goatintraining.com/drills/baseball/): 24 baseball and softball drills for ages 6 to 14 to do at home, in 3 sets: Fielding and swings, Throwing and Hitting and running.
@@ -23,7 +23,7 @@ The website has a page for each of the app's 178 drills: the steps, a starting a
 - [Soccer drills for kids](https://goatintraining.com/drills/soccer/): 24 soccer drills for ages 6 to 14 to do at home, in 3 sets: Ball control, Passing and Moves and finishing.
 
 ## Drills
-- [A-skips: a speed drill for kids](https://goatintraining.com/drills/speed/a-skips.html): A-skips break running into one piece at a time: knee up, toe up, foot down under the hips. A speed drill for ages 6 to 14. Jog first.
+- [A-skips: a speed drill for kids](https://goatintraining.com/drills/speed/a-skips.html): A-skips break running into one piece at a time: knee up, toe up, foot down under the hips. A speed drill for ages 6 to 14.
 - [Sprint form: a speed drill for kids](https://goatintraining.com/drills/speed/sprint-form.html): Sprint form slows running down to one step at a time: the knee comes up and the foot punches straight down under the hips. A speed drill for ages 6 to 14.
 - [First step: a speed drill for kids](https://goatintraining.com/drills/speed/first-step.html): This drill practices reacting to something they see and getting moving in one short step. A speed drill for ages 6 to 14. Go the moment Coach moves the ball.
 - [Start races: a speed drill for kids](https://goatintraining.com/drills/speed/start-races.html): Getting up from the ground and into a sprint teaches the body to sort itself out fast. A speed drill for ages 6 to 14.
@@ -63,6 +63,7 @@ The website has a page for each of the app's 178 drills: the steps, a starting a
 - [Box drill: a footwork drill for kids](https://goatintraining.com/drills/footwork/box-drill.html): The box drill links four ways of moving: forward, sideways, backward and sideways again. A footwork drill for ages 11 to 14.
 - [Shuffle and stick: a footwork drill for kids](https://goatintraining.com/drills/footwork/shuffle-and-stick.html): Shuffle and stick practices moving sideways fast, then stopping still on one leg. A footwork drill for ages 12 to 14.
 - [L run: a footwork drill for kids](https://goatintraining.com/drills/footwork/l-run.html): The L run practices a sharp, square cut at a corner, then sprinting out of it. A footwork drill for ages 12 to 14. Three-quarter speed.
+- [Easy warm-up for kids](https://goatintraining.com/drills/warm-up/easy-warm-up.html): Easy warm-up: a warm-up for ages 6 to 14, with steps and a starting amount. Jog down and back twice, then carioca down and back once.
 - [Dynamic warm-up for kids](https://goatintraining.com/drills/warm-up/dynamic-warm-up.html): This warm-up moves through skipping, knee lifts, kicks and sideways steps, so the legs and hips work in many directions. A warm-up for ages 6 to 14.
 - [Quick-feet warm-up for kids](https://goatintraining.com/drills/warm-up/quick-feet-warm-up.html): This warm-up gets the feet moving with rope, ladder patterns and line hops before harder work. A warm-up for ages 6 to 14.
 - [Control warm-up for kids](https://goatintraining.com/drills/warm-up/control-warm-up.html): The control warm-up adds lunges, squats, balance and landings to the usual jogging. A warm-up for ages 12 to 14.
@@ -88,7 +89,7 @@ The website has a page for each of the app's 178 drills: the steps, a starting a
 - [One-eye catches: a football drill for kids](https://goatintraining.com/drills/football/one-eye-catches.html): One-eye catches: a football drill for ages 6 to 14, with steps and a starting amount. Underhand tosses from 4 yards with a tennis ball or a soft ball.
 - [Two-ball catches: a football drill for kids](https://goatintraining.com/drills/football/two-ball-catches.html): Two-ball catches train wide vision and calm hands, which helps a player see the whole field instead of locking on one thing. A football drill for ages 6 to 14.
 - [Blind turn catches: a football drill for kids](https://goatintraining.com/drills/football/blind-turn-catches.html): Blind turn catches: a football drill for ages 11 to 14, with steps and a starting amount. Coach shouts early. Turn the same way every time.
-- [Handoffs: a football drill for kids](https://goatintraining.com/drills/football/handoffs.html): Handoffs: a football drill for ages 6 to 14, with steps and a starting amount. Walking. Four from each side.
+- [Handoffs: a football drill for kids](https://goatintraining.com/drills/football/handoffs.html): Handoffs: a football drill for ages 6 to 14, with steps and a starting amount. Walking. Six from each side.
 - [Football plant and cut drill for kids](https://goatintraining.com/drills/football/plant-and-cut.html): Football plant and cut: a football drill for ages 6 to 14, with steps and a starting amount. Jog in, sharp cut out.
 - [Hold on tight: a football drill for kids](https://goatintraining.com/drills/football/hold-on-tight.html): Hold on tight trains ball security, so a runner keeps the ball when a defender reaches in to strip it during a run. A football drill for ages 6 to 14.
 - [Flag pulls: a football drill for kids](https://goatintraining.com/drills/football/flag-pulls.html): Flag pulls: a football drill for ages 6 to 14, with steps and a starting amount. Coach walks straight at you.
@@ -149,7 +150,7 @@ The website has a page for each of the app's 178 drills: the steps, a starting a
 - [Bunting: a baseball and softball drill for kids](https://goatintraining.com/drills/baseball/bunting.html): Bunting: a baseball and softball drill for ages 6 to 14, with steps and a starting amount. Coach tosses underhand from close in, with a soft ball.
 - [Rounding first: a baseball and softball drill for kids](https://goatintraining.com/drills/baseball/rounding-first.html): Rounding first: a baseball and softball drill for ages 6 to 14, with steps and a starting amount. Jog it to learn the path.
 - [Hit it the other way: a baseball and softball drill for kids](https://goatintraining.com/drills/baseball/hit-it-the-other-way.html): Hit it the other way: a baseball and softball drill for ages 6 to 14, with steps and a starting amount. Off the tee.
-- [Swing or take: a baseball and softball drill for kids](https://goatintraining.com/drills/baseball/swing-or-take.html): Swing or take: a baseball and softball drill for ages 11 to 14, with steps and a starting amount. Coach makes the balls easy to see: well high or well outside.
+- [Swing or take: a baseball and softball drill for kids](https://goatintraining.com/drills/baseball/swing-or-take.html): Swing or take: a baseball and softball drill for ages 11 to 14, with steps and a starting amount.
 - [Field and throw: a baseball and softball drill for kids](https://goatintraining.com/drills/baseball/field-and-throw.html): Field and throw: a baseball and softball drill for ages 6 to 14, with steps and a starting amount. Rolled grounders. Throw back to Coach.
 - [Live swings: a baseball and softball drill for kids](https://goatintraining.com/drills/baseball/live-swings.html): Live swings: a baseball and softball drill for ages 6 to 14, with steps and a starting amount. Slow pitches. Just make contact.
 - [First-step steals: a baseball and softball drill for kids](https://goatintraining.com/drills/baseball/first-step-steals.html): First-step steals: a baseball and softball drill for ages 6 to 14, with steps and a starting amount. Go on a clap.
